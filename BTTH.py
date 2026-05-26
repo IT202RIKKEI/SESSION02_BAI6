@@ -53,19 +53,17 @@ if is_valid:
 
     # 6. Đánh giá mức chi phí (Toán tử 3 ngôi)
     # toán tử 3 ngôi
-
+    fee_level = "Cao" if total_fee > 500000 else "Thấp"
 
     # đầu ra
     print("---Kết quả---")
     print("Tên: ", patient_name)
-    print("tuổi: ", current_age)
-    print("nhiệt độ: ", body_temperature)
-    print("số ngày bệnh: ", sick_days)
-
-    print("tình trạng: ",current_status)
-    print("mức độ ưu tiên: ", priority_status)
-
-    print(f"tổng chi phí: {total_fee} VND")
-    print("Cao" if total_fee > 500000  else "Thấp")
+    print("Tuổi: ", current_age)
+    print("Nhiệt độ: ", body_temperature)
+    print("Số ngày bệnh: ", sick_days)
+    print("Tình trạng: ", current_status)
+    print("Mức độ ưu tiên: ", priority_status)
+    print(f"Tổng chi phí: {total_fee} VND")
+    print("Mức chi phí: ", fee_level)
 else:
     print("\n[HỆ THỐNG TỪ CHỐI] Dữ liệu đầu vào bị lỗi. Vui lòng nhập lại!")
